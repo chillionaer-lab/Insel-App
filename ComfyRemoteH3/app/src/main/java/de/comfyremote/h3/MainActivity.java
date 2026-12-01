@@ -23,11 +23,11 @@ import android.widget.Toast;
 
 import java.net.URI;
 
-/** Android Studio wrapper of the ComfyRemote H3 /comfy/ web UI.
+/** Android Studio wrapper of the ComfyRemote H3 /comfy2/ web UI.
  * No embedded token. WebView supports image and video upload. */
 public class MainActivity extends Activity {
     private WebView webView;
-    private String serverUrl = "https://chillioneer.pythonanywhere.com/comfy/";
+    private String serverUrl = "https://chillioneer.pythonanywhere.com/comfy2/";
     private ValueCallback<Uri[]> uploadCallback;
     private static final int FILE_CHOOSER_REQUEST = 7041;
 
@@ -39,7 +39,7 @@ public class MainActivity extends Activity {
         root.setOrientation(LinearLayout.VERTICAL);
         root.setBackgroundColor(Color.rgb(12,16,26));
         TextView top=new TextView(this);
-        top.setText("↗  ComfyRemote H3 Online");
+        top.setText("↗  Mittelmeer 2 · On-Demand");
         top.setTextColor(Color.rgb(146,235,204));
         top.setTextSize(14);
         top.setGravity(Gravity.CENTER_VERTICAL);
@@ -88,7 +88,7 @@ public class MainActivity extends Activity {
         root.addView(webView,new LinearLayout.LayoutParams(-1,0,1));
         setContentView(root);
         // Versioned navigation avoids stale cached HTML after a server update.
-        webView.loadUrl(serverUrl + "?app_version=202");
+        webView.loadUrl(serverUrl + "?app_version=1");
     }
 
     @Override protected void onActivityResult(int request,int result,Intent data){

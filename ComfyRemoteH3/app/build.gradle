@@ -4,11 +4,11 @@ android {
     namespace 'de.comfyremote.h3'
     compileSdk 35
     defaultConfig {
-        applicationId 'de.comfyremote.h3online.nativeapp'
+        applicationId 'de.comfyremote.ondemand.nativeapp'
         minSdk 26
         targetSdk 35
-        versionCode 202
-        versionName '2.0.2-H3-30s'
+        versionCode 1
+        versionName '1.0.0'
     }
     compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
 }
